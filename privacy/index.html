@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+<!-- DRAFT PENDING LEGAL REVIEW. Deliberate pre-publish marker until [[LLC LEGAL NAME]], [[MAILING ADDRESS]], [[BACKUP RETENTION PERIOD]], [[EFFECTIVE DATE]], [[VENUE]], and counsel sign-off. Not legal advice. -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RepGen Fitness privacy policy.">
-  <title>Privacy Policy — RepGen Fitness</title>
+  <meta name="description" content="RepGen privacy policy. Draft pending legal review.">
+  <title>Privacy Policy — RepGen</title>
   <link rel="canonical" href="https://repgen.fit/privacy/">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -30,9 +31,11 @@
       <div class="section-inner section-inner--narrow">
         <p class="section-label">Privacy Policy</p>
         <h1>Your data, your workout.</h1>
-        <p class="privacy-updated"><em>Last updated: [[EFFECTIVE DATE]]</em></p>
+        <p class="privacy-updated"><em>Effective date: [[EFFECTIVE DATE]] · Last updated: [[EFFECTIVE DATE]]</em></p>
 
         <div class="policy-block">
+          <p class="draft-banner" role="note"><strong>Draft pending legal review.</strong> This page is a working draft for Nick and counsel. Placeholders ([[LLC LEGAL NAME]], [[MAILING ADDRESS]], [[BACKUP RETENTION PERIOD]], [[EFFECTIVE DATE]], [[VENUE]], and others) stay until they are filled in and a lawyer signs off. It is not legal advice and it is not the final policy.</p>
+
           <ul class="policy-jump">
             <li><a href="#who">Who we are</a></li>
             <li><a href="#collect">What we collect</a></li>
@@ -48,9 +51,7 @@
 
           <h2 id="who">Who we are</h2>
           <p>RepGen is an iPhone workout app. You can build workouts yourself or with AI, get AI workouts on a schedule you set, keep a workout history, and share a workout one-to-one with an accepted friend. Shares do not include free-text messages. It is not a public social network. Android may come later. This policy describes the iOS app.</p>
-          <p>RepGen is for users <strong>18 years of age or older</strong>.</p>
-          <p>The operator of RepGen is [[LLC LEGAL NAME]], [[MAILING ADDRESS]]. In this policy, “RepGen,” “we,” “us,” and “our” mean that operator.</p>
-          <p>Privacy contact: <a href="mailto:support@repgen.fit">support@repgen.fit</a>. See <a href="#contact">Contact</a> below.</p>
+          <p>RepGen is provided by [[LLC LEGAL NAME]], a Missouri limited liability company, [[MAILING ADDRESS]] (“RepGen,” “we,” “us,” and “our”). We are the controller of the personal information described in this policy, which means we decide how and why it is used. Privacy contact: <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
           <p>Washington residents: our separate <a href="../health-data/">Consumer Health Data Privacy Policy</a> describes workout and fitness information under Washington’s My Health My Data Act. That page is also linked from the homepage footer.</p>
 
           <h2 id="collect">Information we collect</h2>
@@ -59,13 +60,14 @@
             <li><strong>Account details.</strong> You can sign in with an email address and password, with Sign in with Apple, or with Google. If you use email, we collect the email address you enter, your name if you provide it, and a username if you set one.</li>
             <li><strong>Sign in with Apple.</strong> Apple shares a unique Apple user ID, and optionally your name and email or a private relay email, with us through Firebase Authentication. We never receive your Apple ID password.</li>
             <li><strong>Workouts and fitness information you enter.</strong> Workouts you build (name, exercises, sets, reps, rest, and notes), workout history, schedules, and preferences.</li>
-            <li><strong>Friends and shared workouts.</strong> If you add friends, we store your friend list and friend requests. We store a record of which workouts you shared with whom and when. Sharing only works between accepted friends.</li>
-            <li><strong>Reports and blocks.</strong> If you report a user, a workout, or a share, we store the report with a snapshot of the reported content or profile, plus internal IDs. You may add an optional short detail (up to 500 characters). We also store the users you block. Reports go to a private list that only RepGen reviews.</li>
-            <li><strong>Notifications.</strong> We send notifications only when a friend shares a workout or a scheduled workout is ready. They include the workout name and, for a share, the friend’s name. They never include message previews. Firebase Cloud Messaging (Google) receives a device push token and that notification.</li>
+            <li><strong>Friends and shared workouts.</strong> If you add friends, we store your friend list and friend requests. We store a record of which workouts you shared with whom and when. Sharing only works between accepted friends. New shares do not include free-text messages or reactions.</li>
+            <li><strong>Reports and blocks.</strong> You can report a user, a workout, or a shared workout. A report stores who filed it (an internal user ID), what was reported (a snapshot of the reported user’s display name and username, or the workout’s name and description, or share/workout snapshot for a share), internal IDs, a preset reason you pick (spam, harassment or bullying, hate speech, sexual content, violence or threats, self-harm, or something else), and an optional note you can type (up to 500 characters). The note is the only free text in RepGen that another person (RepGen’s reviewer) reads. Notes are screened by our automated content filter. We also store the users you block. Reports go to a private list that only RepGen reviews. What happens to reports and blocks when an account is deleted is described under <a href="#retention">Retention and deletion</a>.</li>
+            <li><strong>Notifications.</strong> If you allow notifications, we send them only when a friend shares a workout with you or a scheduled workout is ready. They show the workout name and, for a share, the friend’s name. They never include message previews, because RepGen has no free-text messages. To deliver them we store a device push token (and may store a device identifier used to register that token). Firebase Cloud Messaging (Google) receives that token and the notification content.</li>
             <li><strong>Subscription status.</strong> If you subscribe, Apple charges your Apple ID. We and RevenueCat receive subscription status (for example, whether a plan is active, which product it is, and renewal timing). We do not receive your full payment card number.</li>
-            <li><strong>Support emails.</strong> If you email us at <a href="mailto:support@repgen.fit">support@repgen.fit</a>, we keep the email and our reply so we can help you.</li>
+            <li><strong>Support emails.</strong> If you email <a href="mailto:support@repgen.fit">support@repgen.fit</a>, our email provider Zoho stores your email and our reply. We use them only to help you.</li>
           </ul>
           <p>We do not connect to Apple Health or HealthKit at launch. See <a href="#healthkit">Apple Health</a> for what will apply if we add that later.</p>
+          <p>We do not collect body stats such as weight, height, age, or sex in the app today.</p>
 
           <h2 id="use">How we use information</h2>
           <p>We use personal information to:</p>
@@ -78,31 +80,34 @@
             <li>send a notification you turned on;</li>
             <li>confirm a subscription through Apple and RevenueCat;</li>
             <li>respond to support requests, review reports, and keep the service secure;</li>
-            <li>automatically screen workout names, descriptions, exercise names and notes, usernames, first and last names, and AI-generated workouts for objectionable content using automated filters on our servers;</li>
+            <li>automatically screen workout names, descriptions, exercise names and notes, usernames, first and last names, report notes, and AI-generated workouts for objectionable content using automated filters on our servers;</li>
             <li>comply with law and respond to valid legal process.</li>
           </ul>
 
           <h2 id="ai">AI features</h2>
-          <p>Before your first AI request or before you turn on AI Planner, we ask for your consent in the app. The consent flow names Google as the recipient, lists the data sent, explains the purpose, and links to this policy. Accepting the Terms does not give that consent. If you do not consent, you can still build workouts yourself, and we do not send your information to Google for that feature. You can withdraw consent in <strong>Settings</strong> in the app or by email at <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
-          <p>The AI provider is Google (Gemini API / Google AI Studio). Google’s privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. The Gemini API terms are at <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>. Only workout creation requests are sent to Google. We do not send friend lists, shared workouts, your name, username, email, or account ID.</p>
-          <p>When you ask RepGen to create a workout, we send Google the request you write and your workout settings (workout type, equipment, duration, and difficulty). For scheduled workouts we also send the names, dates, and short descriptions of your recent workouts from that schedule so the new one doesn’t repeat them. Avoid including medical details in AI requests.</p>
-          <p>Under Google’s terms for its paid Gemini API service, Google does not use your requests or responses to improve its products; it processes them as our processor and keeps logs for a limited time for abuse detection and legal compliance. We do not use AI output to advertise to you.</p>
+          <p><strong>What the AI does.</strong> RepGen uses Google’s Gemini API to create individual workouts. It does this when you ask for a workout, and on the days you choose if you turn on AI Planner. Gemini only creates workouts. It does not diagnose, treat, or give medical advice.</p>
+          <p><strong>Your consent comes first.</strong> Before your first AI request, and before you turn on AI Planner, we show a separate consent screen. It names Google as the recipient, lists the data sent, explains why, and links to this policy. Accepting the Terms of Use does not give this consent. If you don’t consent, you can still build workouts yourself, and we send nothing to Google. AI Planner runs automatically on your schedule without asking each time, so turning it on means you consent to those scheduled requests. <span class="todo">[TODO: AI consent screen must ship in the app before this page is published. It must also trigger when AI Planner is turned on.]</span></p>
+          <p><strong>What we send to Google.</strong> For a workout you request: the request you type, plus your workout settings (workout type, equipment, duration, and difficulty). For AI Planner’s scheduled workouts we also send the names, dates, and short descriptions of your recent workouts in that schedule, so the new workout doesn’t repeat them. Please don’t include medical details in AI requests.</p>
+          <p><strong>What we don’t send.</strong> Your account or user ID, name, email, username, friend list, shared workouts, reports, or anything from chat. New shares do not include reactions.</p>
+          <p><strong>How Google handles it.</strong> We use Google’s paid Gemini API. Under those terms, Google processes requests and responses as our service provider (processor) under its Data Processing Addendum. It does not use them to improve its products or train its models. Google keeps prompts and responses for a limited period, only to detect abuse and meet legal requirements. Google’s privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Gemini API terms: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>.</p>
+          <p><strong>We check AI output.</strong> AI-generated workouts pass through the same automated content filter as user content before you see them. AI workouts can still be wrong or unsuitable. See the <a href="../terms/">Terms of Use</a>.</p>
+          <p><strong>Withdrawing consent.</strong> You can withdraw consent at any time in [[AI SETTINGS PATH]] or by emailing <a href="mailto:support@repgen.fit">support@repgen.fit</a>. When you withdraw, we turn off AI Planner and stop sending anything to Google. Withdrawing doesn’t delete workouts already created. You can delete those yourself or delete your account.</p>
 
           <h2 id="providers">Service providers</h2>
-          <p>We use the following providers:</p>
+          <p>We use these service providers (processors). They handle personal information only to provide their service to us, under their terms and data processing agreements:</p>
           <ul>
-            <li><strong>Apple.</strong> Sign in with Apple and in-app purchase. Apple processes payment. Apple’s privacy policy is at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</li>
-            <li><strong>Firebase Authentication (Google).</strong> Sign-in and account security. Firebase Authentication receives your email or relay email, your name if given, authentication tokens, the Firebase UID, your IP address, and device info. It does not receive your workouts. Firebase’s privacy and security information is at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</li>
-            <li><strong>RevenueCat.</strong> Subscription management. We send RevenueCat an app user id and purchase information so the app can tell whether your subscription is active. Its SDK collects device identifiers and an IP address to validate purchases. We do not send RevenueCat your workouts or health information. RevenueCat’s privacy policy is at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
-            <li><strong>Northflank.</strong> Hosts the API servers. Northflank’s privacy policy is at <a href="https://northflank.com/legal/privacy">northflank.com/legal/privacy</a>.</li>
-            <li><strong>MongoDB.</strong> Stores account data, workouts, history, plans, friend connections, share records, reports, blocks, and push tokens.</li>
-            <li><strong>Google (Gemini API).</strong> Workout creation only, as described under <a href="#ai">AI features</a>, and only after you consent.</li>
-            <li><strong>Firebase Cloud Messaging (Google).</strong> Push notifications, as described under <a href="#collect">Information we collect</a>.</li>
-            <li><strong>Expo (EAS).</strong> Builds and delivers the iOS app. Expo’s privacy policy is at <a href="https://expo.dev/privacy">expo.dev/privacy</a>.</li>
-            <li><strong>Zoho Mail.</strong> Hosts <a href="mailto:support@repgen.fit">support@repgen.fit</a> for support email. Zoho’s privacy policy is at <a href="https://www.zoho.com/privacy.html">zoho.com/privacy.html</a>.</li>
+            <li><strong>Firebase Authentication (Google):</strong> email sign-in and Sign in with Apple. Receives your email or Apple relay email, your name if given, the Apple user ID or token, your Firebase user ID, your IP address, and device info. It never receives your workouts. <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+            <li><strong>MongoDB</strong> [[MONGODB HOSTING]]: our database. Stores account data, workouts, history, schedules, friend connections, share records, reports, blocks, push tokens, and device identifiers used for push registration.</li>
+            <li><strong>Northflank:</strong> hosts our API servers. <a href="https://northflank.com/legal/privacy">northflank.com/legal/privacy</a></li>
+            <li><strong>Google Gemini API:</strong> creates workouts, only after you consent, as described under <a href="#ai">AI features</a>.</li>
+            <li><strong>RevenueCat:</strong> subscription status. We send RevenueCat an anonymous app user ID. RevenueCat receives your purchase and subscription history from Apple, and its SDK collects device information and an IP address to validate purchases. It never receives your workouts, name, or email. Your RevenueCat customer record is deleted when your account is permanently deleted. <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
+            <li><strong>Expo (EAS):</strong> the framework and update/build service the app is built on. <a href="https://expo.dev/privacy">expo.dev/privacy</a></li>
+            <li><strong>Firebase Cloud Messaging (Google):</strong> delivers push notifications. Receives your device push token and the notification.</li>
+            <li><strong>Zoho:</strong> hosts our support email (<a href="mailto:support@repgen.fit">support@repgen.fit</a>). Receives what you email us. <a href="https://www.zoho.com/privacy.html">zoho.com/privacy.html</a></li>
+            <li><strong>Apple:</strong> Sign in with Apple, App Store payments, and subscriptions. Apple processes payments under its own privacy policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>). We never receive your full card number.</li>
+            <li><strong>Analytics and crash reporting:</strong> none. We don’t use a third-party analytics or crash-reporting SDK. If we add one, we will name it here first.</li>
           </ul>
-          <p>We do not use a third-party analytics or crash-reporting SDK in the app today.</p>
-          <p>Our service providers process personal information under their service terms and data processing agreements, which limit them to providing services to us. Some providers, including Google and Apple, independently handle limited technical and account data under their own privacy policies.</p>
+          <p>Some providers, including Apple and Google, also handle limited technical and account data on their own behalf under their own privacy policies.</p>
 
           <h2 id="sale">No sale, no ads, no tracking</h2>
           <p>We do not sell your personal information. We do not share it for cross-context behavioral advertising. We do not show ads in RepGen, and we do not track you across other companies’ apps or websites for advertising.</p>
@@ -110,22 +115,28 @@
 
           <h2 id="sharing">Sharing workouts with a friend</h2>
           <p>You can share a workout only with an accepted friend, and each share is one-to-one. Shared workouts are not posted publicly and are not visible to people you did not choose. Sharing gives that friend access to your workout (name, exercises, sets, reps, rest, and notes). It does not create a separate copy. New shares do not include free-text messages or reactions. Your name or username may be shown as the source.</p>
-          <p>If you delete a workout, we delete it and your friends lose access to it. If you delete your account, friends lose access to anything you shared, as described under <a href="#retention">Retention and deletion</a>.</p>
-          <p>You can report or block another user in the app. Blocking a user removes the friendship, removes each of you from the other’s shared workouts, stops friend requests and shares in both directions, and hides each of your profiles, search results, and chats from the other. We review reports within <strong>24 hours</strong> and act on content that breaks our <a href="../terms/">Terms of Use</a>. We may remove content and suspend or terminate accounts that break the <a href="../terms/">Terms of Use</a>.</p>
+          <p>If you delete a workout, we delete it and your friends lose access to it. If you delete your account, your profile and shared workouts are hidden from friends right away and deleted after 30 days, as described under <a href="#retention">Retention and deletion</a>.</p>
+          <p>You can report or block another user in the app. Blocking a user removes the friendship, removes each of you from the other’s shared workouts, stops friend requests and shares in both directions, and hides each of your profiles, search results, and chats from the other. We aim to review reports within <strong>24 hours</strong> and act on content that breaks our <a href="../terms/">Terms of Use</a>. We may remove content and suspend or terminate accounts that break the <a href="../terms/">Terms of Use</a>.</p>
 
           <h2 id="friends">Friends and shared workouts</h2>
           <p>If you add friends, we store your friend list and friend requests. Sharing is one-to-one and only between accepted friends. We store which workouts you shared, with whom, and when. New shares do not include free-text messages or reactions.</p>
-          <p>If your profile is public, other RepGen users can find it in search by your username or first and last name so they can send a friend request. Your email is not searchable.</p>
+          <p>If your profile is public, other RepGen users can find your profile in search by your username or your first and last name so they can send you a friend request. Private profiles are not shown in search unless you are already connected (for example as friends or in a share chat). Your workouts are not listed in public search; only friends you share with can see shared workouts. Your email is never searchable.</p>
           <p>If you or a friend removes the friendship, each of you loses access to the workouts the other shared. Your share history with that friend is hidden, not deleted, and comes back if you become friends again. If either of you deletes your account, the share records that person sent are removed as described under <a href="#retention">Retention and deletion</a>.</p>
-          <p>You can report a user, a workout, or a share from the app. You can block a user from their profile or from a share. Blocking works as described under <a href="#sharing">Sharing workouts with a friend</a>.</p>
-          <p>If you or another user reports content, we may review it to enforce our <a href="../terms/">Terms</a>. Apart from automated filtering, we review shared content when it is reported.</p>
 
           <h2 id="retention">Retention and deletion</h2>
           <p>We keep account information, workouts, history, and related data while your account is active, so the app can show them to you.</p>
-          <p>You can delete your account in the app under <strong>Settings</strong>, then <strong>Delete Account</strong>, or email <a href="mailto:support@repgen.fit">support@repgen.fit</a>. When you request deletion, we start a <strong>30-day</strong> waiting period. Right away your account is hidden from other users (search, profiles, friend lists, and new shares). You can restore it by signing in again within 30 days. After 30 days we permanently delete your personal data from our active systems, including workouts you created, friendships, share records you sent, device push tokens, and your RevenueCat subscriber record. Sign in with Apple tokens are revoked when you request deletion, when our systems can do so. Reports you filed are kept with any free-text detail you added removed. Reports about you are kept with your display name anonymized as "Deleted user." Blocks involving you are deleted. Reports about workouts or shares we delete as part of this purge are deleted with those snapshots. Deleting your account does not cancel an App Store subscription; manage that in your Apple ID subscription settings. Apple and RevenueCat may keep billing and tax records as required by law. Our providers may keep limited logs for a short period under their own terms, as described under <a href="#providers">Service providers</a>. Backups may retain copies for [[BACKUP RETENTION PERIOD]] before they are overwritten.</p>
+          <p><strong>How to delete your account.</strong> In the app, go to <strong>Profile &gt; Account &gt; Delete Account</strong>. You can also email <a href="mailto:support@repgen.fit">support@repgen.fit</a> from the address on your account.</p>
+          <p><strong>What happens right away.</strong> We sign you out, revoke your Sign in with Apple token (if you used it), and hide your profile, your shared workouts, and any legacy share reactions from other users. Friends lose access to workouts you shared. The app shows the exact date your account will be permanently deleted.</p>
+          <p><strong>30-day restore window.</strong> For 30 days your account is pending deletion. If you sign back in before the date shown, your account is restored as it was. During this window we don’t use your information for anything except restoring it at your request or meeting a legal obligation.</p>
+          <p><strong>Permanent deletion after 30 days.</strong> On the date shown, a scheduled process permanently deletes your personal information, including your profile, workouts, history, schedules, friendships, friend requests, shares, blocks, push tokens, your Firebase Authentication account, and your RevenueCat customer record. AI Planner stops.</p>
+          <p><strong>Reports.</strong> To keep RepGen safe, we keep reports after the account involved is deleted, as follows. Reports you filed are kept with any note you wrote removed; the reporter’s internal user ID stays on the report even though the account is gone. Reports about you are kept with your name and username replaced by an anonymous label. A report about a workout or share keeps that workout’s name and description in the snapshot so the decision can be checked until that content is purged with account deletion (or removed by moderation). Reports targeting workouts or shares deleted in your purge are deleted with those snapshots.</p>
+          <p><strong>Backups.</strong> Copies in our database backups are overwritten within [[BACKUP RETENTION PERIOD]] after permanent deletion. Until then, backups are stored securely and used only to recover from data loss. If we ever restore a backup, we delete accounts that were already deleted before we use it. Encryption at rest for database storage: [[ENCRYPTION AT REST]].</p>
+          <p><strong>What others keep.</strong> Apple keeps records of your App Store purchases under Apple’s policies. RevenueCat and Apple may keep transaction records they must keep for billing, tax, or fraud prevention. Google keeps Gemini API logs for a limited period, as described under <a href="#ai">AI features</a>. Support emails in Zoho are kept only as long as needed to answer you, and are deleted when your account is permanently deleted unless a request is still open or the law requires us to keep them.</p>
+          <p><strong>Your subscription isn’t canceled automatically.</strong> Deleting your account or the app doesn’t cancel an App Store subscription. Cancel it in your Apple ID settings (Settings &gt; your name &gt; Subscriptions) before you delete your account.</p>
+          <p>We keep specific information longer only when a law requires it, and only for that purpose.</p>
 
           <h2 id="security">Security</h2>
-          <p>Personal information is encrypted in transit using HTTPS (TLS). We limit access to personal information to people and providers who need it to operate RepGen. No method of storage or transmission is perfectly secure.</p>
+          <p>Personal information is encrypted in transit using HTTPS (TLS). We limit access to personal information to people and providers who need it to operate RepGen. No method of storage or transmission is perfectly secure. Encryption at rest: [[ENCRYPTION AT REST]].</p>
 
           <h2 id="rights">Your privacy rights</h2>
           <p>Depending on where you live, including under US state privacy laws and the laws of the European Economic Area and the United Kingdom, you can ask us to:</p>
@@ -134,7 +145,7 @@
             <li><strong>Correct</strong> information that is inaccurate;</li>
             <li><strong>Delete</strong> your personal information;</li>
             <li><strong>Port</strong> your information — receive a copy in a portable format, and where the law gives the right, ask us to send it to someone else when that is technically feasible;</li>
-            <li><strong>Withdraw consent</strong> where we rely on consent, including consent for AI features. Withdrawal does not affect processing that was lawful before you withdrew. You can withdraw it in <strong>Settings</strong> in the app or by email at <a href="mailto:support@repgen.fit">support@repgen.fit</a>. You can also stop using AI features at any time, and you can delete your account.</li>
+            <li><strong>Withdraw consent</strong> where we rely on consent, including consent for AI features. Withdrawal does not affect processing that was lawful before you withdrew. You can withdraw AI consent at any time in [[AI SETTINGS PATH]] or by emailing <a href="mailto:support@repgen.fit">support@repgen.fit</a>. You can also delete your account in the app.</li>
           </ul>
           <p>You can view and update your profile in the app. To exercise a right, email <a href="mailto:support@repgen.fit">support@repgen.fit</a> from the address on your account, or use in-app deletion for a deletion request. We may need to confirm the request is yours. Where your state’s law allows an authorized agent to submit a request, we will accept one that meets that law’s requirements.</p>
           <p>We respond within <strong>45 days</strong> of receiving a request we can verify. If a law gives you a shorter deadline, we meet that shorter deadline. If you are in the EEA or the United Kingdom, we respond within one month, unless a permitted extension applies, and we will tell you if we extend. If a US state law allows us more time, we will tell you why inside the first 45 days and finish within the extra period that law allows.</p>
@@ -142,7 +153,7 @@
           <p><strong>Non-discrimination.</strong> We will not deny you the app, charge you a different price, or reduce the quality of the app because you exercised a privacy right. A feature can still require the information it needs in order to work. For example, we cannot show a workout you have not created.</p>
 
           <h2 id="children">Children</h2>
-          <p>You must be <strong>18 or older</strong> to use RepGen. We do not knowingly collect information from anyone under 18. If we learn an account belongs to someone under 18, we will delete it or restrict it.</p>
+          <p>RepGen is for adults. You must be <strong>18 or older</strong> to use it, and RepGen is not directed to anyone under 18. We don’t knowingly collect personal information from anyone under 18. If we learn an account belongs to someone under 18, we will close it and delete its data. If you believe a minor is using RepGen, email <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
 
           <h2 id="healthkit">Apple Health, later</h2>
           <p>RepGen does not use Apple Health or HealthKit at launch. If we add that connection, we will ask for your permission before we access any Apple Health data. We will use data you permit only to provide the features you turn on. We will never use it for advertising, marketing, or data mining, and we will not store it in iCloud.</p>
@@ -152,7 +163,7 @@
 
           <h2 id="contact">Privacy contact</h2>
           <p>Email <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
-          <p>You can also write to [[LLC LEGAL NAME]] at [[MAILING ADDRESS]].</p>
+          <p>You can also write to [[LLC LEGAL NAME]], Attn: Privacy, [[MAILING ADDRESS]].</p>
           <p>Related pages: <a href="../terms/">Terms of Use</a> · <a href="../health-data/">Consumer Health Data Privacy Policy</a> · <a href="../#support">Support</a></p>
         </div>
       </div>
@@ -169,7 +180,7 @@
         <a href="../terms/">Terms</a>
         <a class="footer-health" href="../health-data/">Consumer Health Data Privacy Policy</a>
       </nav>
-      <p class="footer-copy">&copy; 2026 RepGen Fitness. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2026 [[LLC LEGAL NAME]]. RepGen is a trademark/trade name of [[LLC LEGAL NAME]]. All rights reserved.</p>
     </div>
   </footer>
 
