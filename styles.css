@@ -393,6 +393,65 @@ a:hover { text-decoration: underline; }
   font-size: 1rem;
 }
 
+.support-faq {
+  text-align: left;
+  max-width: 560px;
+  margin: 48px auto 0;
+}
+
+.support-faq-heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--teal);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.support-faq details {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  background: var(--surface);
+  padding: 0 16px;
+}
+
+.support-faq details[open] {
+  padding-bottom: 12px;
+}
+
+.support-faq summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  padding: 14px 0;
+  list-style: none;
+}
+
+.support-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.support-faq summary::after {
+  content: "+";
+  float: right;
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.support-faq details[open] summary::after {
+  content: "−";
+}
+
+.support-faq details p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0 0 4px;
+}
+
 /* =============================================
    PRIVACY + TERMS
    ============================================= */
