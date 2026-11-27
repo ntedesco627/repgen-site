@@ -12,12 +12,12 @@ Single-page support & privacy site for the **RepGen** iOS app. Satisfies Apple's
 | Features | 4 feature cards |
 | Support | Contact email (support@repgen.fit) |
 | `#privacy` / `#terms` | Short summaries on the homepage. Existing links keep working and point to the full pages. |
-| Privacy Policy | Full draft at `/privacy/` (`privacy/index.html`) |
-| Terms of Use | Full draft at `/terms/` (`terms/index.html`) |
-| Consumer Health Data Privacy Policy | Separate draft at `/health-data/` (`health-data/index.html`), linked from the homepage footer |
+| Privacy Policy | Full policy at `/privacy/` (`privacy/index.html`) |
+| Terms of Use | Full terms at `/terms/` (`terms/index.html`) |
+| Consumer Health Data Privacy Policy | Separate policy at `/health-data/` (`health-data/index.html`), linked from the homepage footer |
 | Footer | Logo + nav links, including the consumer health data policy |
 
-The legal pages are drafts pending legal review. They are not legal advice. Facts that are not confirmed yet are marked `[TODO: …]` in the pages.
+Legal pages may include placeholders in `[[BRACKETS]]` for the owner to fill before publish (see PR description).
 
 ## Adding real screenshots
 
@@ -61,6 +61,5 @@ Upload this folder to any static host with HTTPS:
 - [ ] Page does NOT redirect to the App Store
 - [ ] (Recommended) Link to `/privacy/` and `#support` from the app
 - [ ] Production Gemini API key is on a billing-enabled (paid tier) Google project before any real users, including beta testers.
-- [ ] Remove draft banners and DRAFT comments before publish
-- [ ] Report and block, the content filter, and the AI consent screen are shipped in the app
+- [ ] Fill in `[[LLC LEGAL NAME]]`, `[[MAILING ADDRESS]]`, `[[BACKUP RETENTION PERIOD]]`, and `[[EFFECTIVE DATE]]` on the legal pages
 - [ ] App privacy link updated from `/#privacy` to `/privacy/`
