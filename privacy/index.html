@@ -51,7 +51,9 @@
 
           <h2 id="who">Who we are</h2>
           <p>RepGen is an iPhone workout app. You can build workouts yourself or with AI, get AI workouts on a schedule you set, keep a workout history, and share a workout one-to-one with an accepted friend. Shares do not include free-text messages. It is not a public social network. Android may come later. This policy describes the iOS app.</p>
-          <p>RepGen is provided by [[LLC LEGAL NAME]], a Missouri limited liability company, [[MAILING ADDRESS]] (“RepGen,” “we,” “us,” and “our”). We are the controller of the personal information described in this policy, which means we decide how and why it is used. Privacy contact: <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
+          <p>RepGen is operated by NTECH LLC, a Missouri limited liability company.</p>
+          <p>RepGen is provided by NTECH LLC (“RepGen,” “we,” “us,” and “our”). We are the controller of the personal information described in this policy, which means we decide how and why it is used. Privacy contact: <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
+          <!-- TODO: add PO box before launch -->
           <p>Washington residents: our separate <a href="../health-data/">Consumer Health Data Privacy Policy</a> describes workout and fitness information under Washington’s My Health My Data Act. That page is also linked from the homepage footer.</p>
 
           <h2 id="collect">Information we collect</h2>
@@ -97,7 +99,7 @@
           <p>We use these service providers (processors). They handle personal information only to provide their service to us, under their terms and data processing agreements:</p>
           <ul>
             <li><strong>Firebase Authentication (Google):</strong> email sign-in and Sign in with Apple. Receives your email or Apple relay email, your name if given, the Apple user ID or token, your Firebase user ID, your IP address, and device info. It never receives your workouts. <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
-            <li><strong>MongoDB</strong> [[MONGODB HOSTING]]: our database. Stores account data, workouts, history, schedules, friend connections, share records, reports, blocks, push tokens, and device identifiers used for push registration.</li>
+            <li><strong>MongoDB Atlas</strong>: our database. Stores account data, workouts, history, schedules, friend connections, share records, reports, blocks, push tokens, and device identifiers used for push registration.</li>
             <li><strong>Northflank:</strong> hosts our API servers. <a href="https://northflank.com/legal/privacy">northflank.com/legal/privacy</a></li>
             <li><strong>Google Gemini API:</strong> creates workouts, only after you consent, as described under <a href="#ai">AI features</a>.</li>
             <li><strong>RevenueCat:</strong> subscription status. We send RevenueCat an anonymous app user ID. RevenueCat receives your purchase and subscription history from Apple, and its SDK collects device information and an IP address to validate purchases. It never receives your workouts, name, or email. Your RevenueCat customer record is deleted when your account is permanently deleted. <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
@@ -116,7 +118,7 @@
           <h2 id="sharing">Sharing workouts with a friend</h2>
           <p>You can share a workout only with an accepted friend, and each share is one-to-one. Shared workouts are not posted publicly and are not visible to people you did not choose. Sharing gives that friend access to your workout (name, exercises, sets, reps, rest, and notes). It does not create a separate copy. New shares do not include free-text messages or reactions. Your name or username may be shown as the source.</p>
           <p>If you delete a workout, we delete it and your friends lose access to it. If you delete your account, your profile and shared workouts are hidden from friends right away and deleted after 30 days, as described under <a href="#retention">Retention and deletion</a>.</p>
-          <p>You can report or block another user in the app. Blocking a user removes the friendship, removes each of you from the other’s shared workouts, stops friend requests and shares in both directions, and hides each of your profiles, search results, and shares from the other. We aim to review reports within <strong>24 hours</strong> and act on content that breaks our <a href="../terms/">Terms of Use</a>. We may remove content and suspend or terminate accounts that break the <a href="../terms/">Terms of Use</a>.</p>
+          <p>You can report or block another user in the app. Blocking a user removes the friendship, removes each of you from the other’s shared workouts, stops friend requests and shares in both directions, and hides each of your profiles, search results, and shares from the other. We aim to review reports within <strong>48 hours</strong> and act on content that breaks our <a href="../terms/">Terms of Use</a>. We may remove content and suspend or terminate accounts that break the <a href="../terms/">Terms of Use</a>.</p>
 
           <h2 id="friends">Friends and shared workouts</h2>
           <p>If you add friends, we store your friend list and friend requests. Sharing is one-to-one and only between accepted friends. We store which workouts you shared, with whom, and when. New shares do not include free-text messages or reactions.</p>
@@ -130,13 +132,13 @@
           <p><strong>30-day restore window.</strong> For 30 days your account is pending deletion. If you sign back in before the date shown, your account is restored as it was. During this window we don’t use your information for anything except restoring it at your request or meeting a legal obligation.</p>
           <p><strong>Permanent deletion after 30 days.</strong> On the date shown, a scheduled process permanently deletes your personal information, including your profile, workouts, history, schedules, friendships, friend requests, shares, any legacy reactions, blocks, push tokens, your Firebase Authentication account, and your RevenueCat customer record. AI Planner stops.</p>
           <p><strong>Reports.</strong> To keep RepGen safe, we keep reports after the account involved is deleted, as follows. Reports you filed are kept with any note you wrote removed; the reporter’s internal user ID stays on the report even though the account is gone. Reports about you are kept with your name and username replaced by an anonymous label. A report about a workout or share keeps that workout’s name and description in the snapshot so the decision can be checked until that content is purged with account deletion (or removed by moderation). Reports targeting workouts or shares deleted in your purge are deleted with those snapshots.</p>
-          <p><strong>Backups.</strong> Copies in our database backups are overwritten within [[BACKUP RETENTION PERIOD]] after permanent deletion. Until then, backups are stored securely and used only to recover from data loss. If we ever restore a backup, we delete accounts that were already deleted before we use it. Encryption at rest for database storage: [[ENCRYPTION AT REST]].</p>
+          <p><strong>Backups.</strong> Copies in our database backups are overwritten within [[BACKUP RETENTION PERIOD]] after permanent deletion. Until then, backups are stored securely and used only to recover from data loss. If we ever restore a backup, we delete accounts that were already deleted before we use it. Data at rest in our database is encrypted by our hosting provider (MongoDB Atlas).</p>
           <p><strong>What others keep.</strong> Apple keeps records of your App Store purchases under Apple’s policies. RevenueCat and Apple may keep transaction records they must keep for billing, tax, or fraud prevention. Google keeps Gemini API logs for a limited period, as described under <a href="#ai">AI features</a>. Support emails in Zoho are kept only as long as needed to answer you, and are deleted when your account is permanently deleted unless a request is still open or the law requires us to keep them.</p>
           <p><strong>Your subscription isn’t canceled automatically.</strong> Deleting your account or the app doesn’t cancel an App Store subscription. Cancel it in your Apple ID settings (Settings &gt; your name &gt; Subscriptions) before you delete your account.</p>
           <p>We keep specific information longer only when a law requires it, and only for that purpose.</p>
 
           <h2 id="security">Security</h2>
-          <p>Personal information is encrypted in transit using HTTPS (TLS). We limit access to personal information to people and providers who need it to operate RepGen. No method of storage or transmission is perfectly secure. Encryption at rest: [[ENCRYPTION AT REST]].</p>
+          <p>Personal information is encrypted in transit using HTTPS (TLS). We limit access to personal information to people and providers who need it to operate RepGen. No method of storage or transmission is perfectly secure. Data at rest is encrypted by our database hosting provider (MongoDB Atlas).</p>
 
           <h2 id="rights">Your privacy rights</h2>
           <p>Depending on where you live, including under US state privacy laws and the laws of the European Economic Area and the United Kingdom, you can ask us to:</p>
@@ -163,7 +165,7 @@
 
           <h2 id="contact">Privacy contact</h2>
           <p>Email <a href="mailto:support@repgen.fit">support@repgen.fit</a>.</p>
-          <p>You can also write to [[LLC LEGAL NAME]], Attn: Privacy, [[MAILING ADDRESS]].</p>
+          <!-- TODO: add PO box before launch -->
           <p>Related pages: <a href="../terms/">Terms of Use</a> · <a href="../health-data/">Consumer Health Data Privacy Policy</a> · <a href="../#support">Support</a></p>
         </div>
       </div>
@@ -180,7 +182,7 @@
         <a href="../terms/">Terms</a>
         <a class="footer-health" href="../health-data/">Consumer Health Data Privacy Policy</a>
       </nav>
-      <p class="footer-copy">&copy; 2026 [[LLC LEGAL NAME]]. RepGen is a trademark/trade name of [[LLC LEGAL NAME]]. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2026 NTECH LLC. RepGen is a trademark/trade name of NTECH LLC. All rights reserved.</p>
     </div>
   </footer>
 
