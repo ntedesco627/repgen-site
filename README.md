@@ -17,8 +17,6 @@ Single-page support & privacy site for the **RepGen** iOS app. Satisfies Apple's
 | Consumer Health Data Privacy Policy | Separate policy at `/health-data/` (`health-data/index.html`), linked from the homepage footer |
 | Footer | Logo + nav links, including the consumer health data policy |
 
-Legal pages may include placeholders in `[[BRACKETS]]` for the owner to fill before publish (see PR description).
-
 ## Adding real screenshots
 
 The three phone mockup frames in the **Screenshots** section are CSS placeholders. To replace them:
@@ -61,5 +59,4 @@ Upload this folder to any static host with HTTPS:
 - [ ] Page does NOT redirect to the App Store
 - [ ] (Recommended) Link to `/privacy/` and `#support` from the app
 - [ ] Production Gemini API key is on a billing-enabled (paid tier) Google project before any real users, including beta testers.
-- [ ] Fill in `[[LLC LEGAL NAME]]`, `[[MAILING ADDRESS]]`, `[[BACKUP RETENTION PERIOD]]`, and `[[EFFECTIVE DATE]]` on the legal pages
 - [ ] App privacy link updated from `/#privacy` to `/privacy/`

@@ -579,27 +579,6 @@ a:hover { text-decoration: underline; }
   font-weight: 600;
 }
 
-p.draft-banner {
-  background: rgba(255, 193, 7, 0.12);
-  border: 1px solid rgba(255, 193, 7, 0.5);
-  color: #f6d78a;
-  border-radius: var(--radius);
-  padding: 14px 16px;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  margin-bottom: 22px;
-}
-
-.todo {
-  background: rgba(255, 186, 0, 0.22);
-  color: #ffe08a;
-  border-radius: 3px;
-  padding: 0.05em 0.28em;
-  font-weight: 600;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
 .policy-lead {
   margin-bottom: 8px;
 }
